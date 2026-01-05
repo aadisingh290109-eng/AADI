@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Vision Tracker",
+  "description": "Real-time object detection, tracking, and video analysis using Gemini 2.5 Flash and Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
